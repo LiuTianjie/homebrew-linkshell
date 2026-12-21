@@ -1,8 +1,8 @@
 class Linkshell < Formula
   desc "Follow, steer and approve the coding agents on your computer from your phone"
   homepage "https://github.com/LiuTianjie/LinkShell"
-  url "https://registry.npmjs.org/linkshell-cli/-/linkshell-cli-0.10.160.tgz"
-  sha256 "48c0317e0dde149e39e38e0270e444c1b075a0f305ed0e3ce3086e452ab8f33c"
+  url "https://registry.npmjs.org/linkshell-cli/-/linkshell-cli-0.10.162.tgz"
+  sha256 "ea8c25d8c23a57d333ff5657e6825f5c3bc426b34de127f027f00fe7c6dae55a"
   license "MIT"
 
   depends_on "node@22"
